@@ -1,0 +1,2 @@
+# tech.com
+NA
